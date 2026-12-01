@@ -30,7 +30,7 @@ Overall score: **4.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/17 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/18 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 3 | 1 | 0 | 1 | 11 |
-| last60d | 2026-10-01 | 1 | 8 | 1 | 1 | 1 | 32 |
-| 90d | 2026-09-01 | 1 | 13 | 1 | 5 | 1 | 45 |
-| last180d | 2026-06-03 | 3 | 29 | 2 | 15 | 4 | 134 |
-| 360d | 2025-12-05 | 7 | 95 | 2 | 45 | 10 | 396 |
-| last720d | 2024-12-10 | 13 | 191 | 5 | 80 | 31 | 802 |
+| 30d | 2026-11-01 | 0 | 3 | 1 | 0 | 1 | 11 |
+| last60d | 2026-10-02 | 1 | 8 | 1 | 1 | 1 | 32 |
+| 90d | 2026-09-02 | 1 | 13 | 1 | 5 | 1 | 45 |
+| last180d | 2026-06-04 | 3 | 28 | 2 | 15 | 4 | 134 |
+| 360d | 2025-12-06 | 7 | 95 | 2 | 45 | 10 | 396 |
+| last720d | 2024-12-11 | 13 | 189 | 5 | 80 | 30 | 799 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for stack lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:13:36Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:52:17Z._
