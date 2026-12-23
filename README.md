@@ -14,23 +14,23 @@ x install stack
 
 ## Code insight
 
-Total: **68,154** lines of code across **1115** files in the top 5 languages.
+Total: **68,131** lines of code across **1114** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 50,591 | 12,133 | 5,894 | 700 |
+| Haskell | 50,599 | 12,133 | 5,894 | 700 |
 | Svg | 11,802 | 2,324 | 3 | 11 |
-| Yaml | 3,491 | 215 | 845 | 372 |
+| Yaml | 3,460 | 195 | 841 | 371 |
 | Cabal | 1,242 | 13 | 77 | 14 |
 | Sh | 908 | 249 | 143 | 18 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.9 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/18 approved changesets -- score normalized to 1
+- **Code-Review** (2/10) — Found 4/18 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `rc/v4.1.0.3` (2026-06-13)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 36
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 2252 · **Open PRs**: 8 · **Closed issues**: 3861 · **Open issues**: 603 · **Commits**: 11918
+- **Releases**: 82 · **Merged PRs**: 2254 · **Open PRs**: 7 · **Closed issues**: 3861 · **Open issues**: 603 · **Commits**: 11925
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 1 | 0 | 3 | 3 |
-| last60d | 2026-10-23 | 0 | 6 | 2 | 1 | 4 | 22 |
-| 90d | 2026-09-23 | 1 | 10 | 2 | 1 | 4 | 35 |
-| last180d | 2026-06-25 | 2 | 28 | 3 | 12 | 6 | 97 |
-| 360d | 2025-12-27 | 6 | 92 | 3 | 43 | 13 | 366 |
-| last720d | 2025-01-01 | 11 | 186 | 6 | 80 | 33 | 771 |
+| 30d | 2026-11-23 | 0 | 3 | 0 | 0 | 3 | 10 |
+| last60d | 2026-10-24 | 0 | 8 | 1 | 1 | 4 | 29 |
+| 90d | 2026-09-24 | 1 | 11 | 1 | 1 | 4 | 42 |
+| last180d | 2026-06-26 | 2 | 30 | 1 | 12 | 6 | 104 |
+| 360d | 2025-12-28 | 6 | 94 | 2 | 43 | 13 | 373 |
+| last720d | 2025-01-02 | 11 | 188 | 5 | 80 | 33 | 775 |
 
 ## Release assets
 
@@ -115,4 +115,4 @@ Install metadata for stack lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:25:04Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:46:54Z._
